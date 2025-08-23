@@ -1,0 +1,19 @@
+*{
+    margin: 5px;
+    padding: 0;
+}
+.navebar{
+    text-align: right;
+    background-color: blueviolet;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+    
+    
+}
+.navebar li{
+    display: inline;
+    margin-right: 30px;
+    color: white;
+    text-transform: uppercase;
+}
